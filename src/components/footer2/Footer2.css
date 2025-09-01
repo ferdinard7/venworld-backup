@@ -1,0 +1,103 @@
+.site-footer {
+  background-color: #020842;
+  color: #ccc;
+  padding: 40px 0 20px;
+  font-size: 14px;
+}
+
+.newsletter-submit-btn {
+  color: #000;
+  background-color: #fff;
+  width: 75px;
+  padding: 5px 5px;
+  margin-top: 5px;
+  border-radius: 5px;
+}
+
+.footer-company-grid {
+  margin-top: 100px;
+}
+.footer-image {
+    width: 20px;
+    margin-left: 10px;
+}
+
+.site-footer h6 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.site-footer p {
+  color: #aaa;
+}
+
+.footer-social a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #fff;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.footer-social a:hover {
+  color: #0d6efd;
+}
+
+.footer-links,
+.footer-contact {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li,
+.footer-contact li {
+  margin-bottom: 8px;
+  
+}
+
+.social_links_block {
+  color: #fff;
+}
+.footer-links a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #0d6efd;
+}
+
+hr {
+  border-top: 1px solid #444;
+}
+
+.text-center p {
+  margin: 0;
+  font-size: 13px;
+  color: #888;
+}
+
+
+@media (max-width: 768px) {
+  .footer-venworld {
+    width: 80%;
+  }
+
+  #reduce {
+    font-size: 13px;
+  }
+
+    #reduce-p {
+    font-size: 13px;
+  }
+
+  .iconbox_content {
+    padding: 0 10px;
+  }
+
+    /* #reduce-f {
+  
+  } */
+
+}
